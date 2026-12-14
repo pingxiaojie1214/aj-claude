@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: aj-claude
+  ai:
+    deepseek:
+      api-key: sk-ba5df1afe7f94cf499aebd2542e7900a
+      chat:
+        model: deepseek-v4-pro
+        base-url: https://api.deepseek.com
+    mcp:
+      client:
+        stdio:
+          servers-configuration: classpath:/mcp/mcp-servers-config.json
+logging:
+  threshold:
+    console: ERROR
+  level:
+    org:
+      springframework:
+        ai:
+          chat:
+            client:
+              advisor: DEBUG
